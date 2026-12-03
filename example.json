@@ -1,0 +1,231 @@
+{
+  "title": "定向验证：DNP能力、硅藻机制与跨体系边界",
+  "description": "",
+  "topics": [
+    {
+      "id": "targeted-dnp-diatom",
+      "title": "定向验证：DNP能力、硅藻机制与跨体系边界",
+      "title_en": "Targeted validation: DNP capability, diatom mechanisms and cross-system limits",
+      "coverage": "局部Quick验证；不是领域穷尽综述。已有成果作为框架，补查2026原创并核查技术转移限制。",
+      "coverage_en": "Local Quick validation, not an exhaustive field review. Existing work supplies the framework; 2026 original research and technology-transfer limits were checked.",
+      "delivery": {
+        "mode": "bilingual"
+      },
+      "nodes": [
+        {
+          "id": "q",
+          "title": "DNP能否独自解释图案形成？",
+          "title_en": "Can DNP alone explain pattern formation?",
+          "body": "先区分局部化学读出与空间几何、遗传机制。",
+          "body_en": "Separate local chemical readouts from spatial geometry and genetic mechanisms.",
+          "kind": "finding",
+          "status": "unverified",
+          "network": "both",
+          "year": null,
+          "source_ids": [],
+          "key": true
+        },
+        {
+          "id": "n21",
+          "title": "局部化学与超分子组织",
+          "title_en": "Local chemistry and supramolecular organization",
+          "body": "低温、自由基及同位素标记的生物硅样品可作DNP谱学；不等于活细胞形态电影。",
+          "body_en": "DNP spectroscopy probes labelled biosilica using radicals and cryogenic conditions; this is not live-cell morphogenesis imaging.",
+          "kind": "finding",
+          "status": "literature_supported",
+          "network": "technology",
+          "year": 2021,
+          "source_ids": [
+            "s21"
+          ],
+          "key": true
+        },
+        {
+          "id": "n23",
+          "title": "HeLa细胞能力不能直接外推硅藻",
+          "title_en": "HeLa capability does not directly establish diatom transfer",
+          "body": "高场演示使用HeLa细胞与分离细胞核、标记泛素和SNAPol-1；SDV递送与定位仍待验证。",
+          "body_en": "The high-field demonstration uses HeLa cells, isolated nuclei, labelled ubiquitin and SNAPol-1; SDV delivery and localization remain unvalidated.",
+          "kind": "finding",
+          "status": "literature_supported",
+          "network": "technology",
+          "year": 2023,
+          "source_ids": [
+            "s23"
+          ],
+          "key": true
+        },
+        {
+          "id": "n24",
+          "title": "膜接触与曲率的形态证据",
+          "title_en": "Morphological evidence for membrane contacts and curvature",
+          "body": "cryo-ET给出原位结构约束；阶段排序是重构，不能把结构相关直接当作充分因果。",
+          "body_en": "Cryo-ET provides in situ structural constraints; stage order is reconstructed, and structural association alone is not sufficient causality.",
+          "kind": "finding",
+          "status": "literature_supported",
+          "network": "science",
+          "year": 2024,
+          "source_ids": [
+            "s24"
+          ],
+          "key": true
+        },
+        {
+          "id": "n26",
+          "title": "基因扰动与硅条件改变机制边界",
+          "title_en": "Gene perturbation and silicon conditions refine the mechanism boundary",
+          "body": "dAnk突变体的形态受硅供应影响；当前证据限于所研究物种和条件，不能推广至全部硅藻。",
+          "body_en": "Morphology of dAnk mutants depends on silicon availability; the evidence is bounded to the studied species and conditions, not all diatoms.",
+          "kind": "finding",
+          "status": "literature_supported",
+          "network": "science",
+          "year": 2026,
+          "source_ids": [
+            "s26"
+          ],
+          "key": true
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "n21",
+          "target": "q",
+          "type": "qualifies",
+          "authority": "interpretation",
+          "direction": "directed",
+          "basis": "化学读出仅约束问题的一部分。",
+          "basis_en": "Chemical readouts constrain only part of the question.",
+          "source_ids": [
+            "s21"
+          ]
+        },
+        {
+          "id": "e2",
+          "source": "n23",
+          "target": "q",
+          "type": "limits",
+          "authority": "interpretation",
+          "direction": "directed",
+          "basis": "跨体系转移缺少直接证据。",
+          "basis_en": "Direct evidence for transfer across systems is missing.",
+          "source_ids": [
+            "s23"
+          ]
+        },
+        {
+          "id": "e3",
+          "source": "n24",
+          "target": "n26",
+          "type": "progression",
+          "authority": "interpretation",
+          "direction": "directed",
+          "basis": "科研理解从结构关联补充到遗传和环境扰动，非声称直接因果继承。",
+          "basis_en": "Understanding expands from structural associations to genetic and environmental perturbations, without claiming direct causal lineage.",
+          "source_ids": [
+            "s24",
+            "s26"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "s21",
+          "title": "DNP-supported solid-state NMR studies of enriched biosilica",
+          "locator": "2021，方法2.1–2.2及引言",
+          "locator_en": "2021, Methods2.1–2.2 and Introduction",
+          "access": "原文相关段落或摘要，具体层级见科研核查表",
+          "access_en": "Original paragraphs or abstract; see claim-level audit for exact access level",
+          "url": "https://doi.org/10.1007/s43939-021-00009-9"
+        },
+        {
+          "id": "s24",
+          "title": "Intracellular morphogenesis of diatom silica is guided by local variations in membrane curvature",
+          "locator": "2024，摘要及cryo-ET结果",
+          "locator_en": "2024, Abstract and cryo-ET results",
+          "access": "原文相关段落或摘要，具体层级见科研核查表",
+          "access_en": "Original paragraphs or abstract; see claim-level audit for exact access level",
+          "url": "https://doi.org/10.1038/s41467-024-52211-x"
+        },
+        {
+          "id": "s26",
+          "title": "The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability",
+          "locator": "2026-06-29，摘要及突变体结果摘段",
+          "locator_en": "2026-06-29, Abstract and mutant-results excerpts",
+          "access": "原文相关段落或摘要，具体层级见科研核查表",
+          "access_en": "Original paragraphs or abstract; see claim-level audit for exact access level",
+          "url": "https://doi.org/10.1038/s42003-026-10583-4"
+        },
+        {
+          "id": "s23",
+          "title": "A high-field cellular DNP-supported solid-state NMR approach to study proteins with sub-cellular specificity",
+          "locator": "2023，HeLa及分离细胞核方法段；PMID37736634",
+          "locator_en": "2023, HeLa and isolated-nucleus methods; PMID37736634",
+          "access": "原文相关段落或摘要，具体层级见科研核查表",
+          "access_en": "Original paragraphs or abstract; see claim-level audit for exact access level",
+          "url": "https://doi.org/10.1039/d3sc02117c"
+        }
+      ],
+      "routes": [
+        {
+          "id": "r",
+          "title": "读出与机制边界",
+          "title_en": "Readout and mechanism limits",
+          "nodes": [
+            "q",
+            "n21",
+            "n23",
+            "n24",
+            "n26"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "o",
+          "title": "待核候选：先做定位与样品兼容性预检",
+          "title_en": "Unverified candidate: localization and sample-compatibility pilot first",
+          "body": "不列为优先推荐。先核递送、定位与细胞状态，再决定是否值得DNP；若只问孔形态先用cryo-ET，若只问总体化学先用常规固体核磁。失败则停止跨体系推广。",
+          "body_en": "Not prioritized. Check delivery, localization and cell state before investing in DNP; use cryo-ET first for pore morphology and conventional solid-state NMR for bulk chemistry. Stop cross-system transfer if compatibility fails.",
+          "status": "unverified",
+          "depends_on": [
+            "n21",
+            "n23",
+            "n24",
+            "n26"
+          ],
+          "source_ids": [
+            "s21",
+            "s23",
+            "s24",
+            "s26"
+          ]
+        }
+      ],
+      "research": {
+        "scope": "custom",
+        "depth": "quick",
+        "actual_depth": "partial",
+        "from": "2021-01-01",
+        "to": "2026-12-03",
+        "searched_through": "2026-12-03",
+        "searches": [
+          {
+            "date": "2026-12-03",
+            "query": "diatom silica morphogenesis 2026 2025 membrane primary research",
+            "entrypoint": "WebSearch → PubMed → publisher"
+          },
+          {
+            "date": "2026-12-03",
+            "query": "high-field cellular DNP sub-cellular 2023",
+            "entrypoint": "PubMed → RSC/PMC original sections"
+          }
+        ],
+        "note_zh": "局部Quick实测；核心技术转移问题已能作保留判断。全文及补充数据未全部取得，未做领域召回，实际完成深度PARTIAL，Token未知。",
+        "note_en": "Local Quick trial sufficient for a cautious technology-transfer screening decision. Full texts and supplementary data were not all accessible; field-wide recall was not tested. Actual depth PARTIAL; token use unknown."
+      }
+    }
+  ],
+  "format": "rla-map/1",
+  "revision": 1
+}
